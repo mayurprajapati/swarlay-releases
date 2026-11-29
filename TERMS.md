@@ -92,4 +92,4 @@ current version is always the one published with the app's releases.
 ## 12. Contact
 
 Questions about these Terms can be raised through the issue tracker of the Swarlay releases
-repository on GitHub.
+repository on GitHub, or via the developer's website at https://mayurprajapati.in.
