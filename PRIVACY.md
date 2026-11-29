@@ -85,4 +85,4 @@ does, and the current version is always the one published with the app's release
 ## 9. Contact
 
 Questions about this policy can be raised through the issue tracker of the Swarlay releases
-repository on GitHub.
+repository on GitHub, or via the developer's website at https://mayurprajapati.in.
