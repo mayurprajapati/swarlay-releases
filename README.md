@@ -18,7 +18,7 @@ by itself and offers to update.
 
 ## Copyright
 
-© 2026 Mayur Prajapati. All rights reserved.
+© 2026 Mayur Prajapati — https://mayurprajapati.in. All rights reserved.
 
 Swarlay's source code is **not** public. The app, its code and its bundled content are
 proprietary; see the [Terms &amp; Conditions](TERMS.md). You may not copy, modify, redistribute,
